@@ -62,10 +62,10 @@ State traffic-stop datasets (e.g. Connecticut CTRP3, Stanford Open Policing Proj
 
 ## References
 
-- Andresen, M. A. (2006). Crime measures and the spatial analysis of criminal activity. *British Journal of Criminology*, 46(2), 258–285. https://doi.org/10.1093/bjc/azi054
-- Andresen, M. A. (2011). The ambient population and crime analysis. *The Professional Geographer*, 63(2), 193–212.
-- Boivin, R., & Felson, M. (2018). Crimes by visitors versus crimes by residents: The influence of visitor inflows. *Journal of Quantitative Criminology*, 34(2), 465–480. https://doi.org/10.1007/s10940-017-9341-1
-- Pierson, E., et al. (2020). A large-scale analysis of racial disparities in police stops across the United States. *Nature Human Behaviour*, 4(7), 736–745. https://doi.org/10.1038/s41562-020-0858-1
+- Andresen, M. A. (2006). Crime measures and the spatial analysis of criminal activity. *British Journal of Criminology*, 46(2), 258–285. https://doi.org/10.1093/bjc/azi054 — *Why here:* Shows that crime rates computed with an ambient population differ from residential rates; the comparison done in `rates.py`.
+- Andresen, M. A. (2011). The ambient population and crime analysis. *The Professional Geographer*, 63(2), 193–212. — *Why here:* Reviews ambient-population measures for crime analysis; frames traffic stops as a new, open proxy.
+- Boivin, R., & Felson, M. (2018). Crimes by visitors versus crimes by residents: The influence of visitor inflows. *Journal of Quantitative Criminology*, 34(2), 465–480. https://doi.org/10.1007/s10940-017-9341-1 — *Why here:* Separates crimes by visitors and residents; the conceptual model behind the resident/non-resident decomposition in `models.py`.
+- Pierson, E., et al. (2020). A large-scale analysis of racial disparities in police stops across the United States. *Nature Human Behaviour*, 4(7), 736–745. https://doi.org/10.1038/s41562-020-0858-1 — *Why here:* Built the national standardised stop dataset (Stanford Open Policing Project) and shows stops reflect police decisions as well as traffic. Read it as a caveat: stop counts measure the population on the road only after accounting for enforcement intensity.
 
 ## Citation and license
 
